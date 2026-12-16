@@ -42,14 +42,6 @@ Update this section according to the technologies used in the project.
 - **Programming Language:** JavaScript
 - **Version Control:** Git & GitHub
 
-## 📸 Screenshots
-
-Add project screenshots here.
-
-```markdown
-![PitchGuard Dashboard](./screenshots/dashboard.png)
-```
-
 ## ⚙️ Installation & Setup
 
 Follow these steps to run PitchGuard locally.
